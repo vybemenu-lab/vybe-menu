@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vybe Menu Download</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b0b0b;
+    color: white;
+    text-align: center;
+}
+
+.header {
+    padding: 50px 20px;
+}
+
+.header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 18px;
+    opacity: 0.85;
+    margin-bottom: 30px;
+}
+
+.download-btn {
+    background: #2ecc71;
+    border: none;
+    padding: 16px 40px;
+    font-size: 18px;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.download-btn:hover {
+    background: #27ae60;
+}
+
+.section {
+    background: white;
+    color: black;
+    padding: 40px 20px;
+}
+
+.video iframe {
+    width: 80%;
+    max-width: 800px;
+    height: 450px;
+    border-radius: 10px;
+}
+
+.footer {
+    background: #0b0b0b;
+    padding: 30px 20px;
+    font-size: 14px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.75);
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background: #121212;
+    padding: 30px;
+    border-radius: 12px;
+    width: 320px;
+}
+
+.modal-content h2 {
+    margin-bottom: 20px;
+}
+
+.modal-content button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 14px;
+    border-radius: 25px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.mega {
+    background: #d63031;
+    color: white;
+}
+
+.mediafire {
+    background: #0984e3;
+    color: white;
+}
+
+.close {
+    background: #444;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Thanks for the purchase!</h1>
+    <p>Thank you for your purchase — we appreciate your support.</p>
+    <button class="download-btn" onclick="openModal()">⬇ LOADER DOWNLOAD</button>
+</div>
+
+<div class="section">
+    <h2>Follow the video carefully:</h2>
+    <div class="video">
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID_HERE"
+                frameborder="0"
+                allowfullscreen>
+        </iframe>
+    </div>
+</div>
+
+<div class="footer">
+    <p><b>KEYS TO USE</b><br>INSERT – Open Menu</p>
+    <p><b>INFORMATION</b><br>
+        In the event of an HWID change, please contact Discord support.<br>
+        Login sharing is not permitted.
+    </p>
+</div>
+
+<!-- DOWNLOAD MODAL -->
+<div class="modal" id="downloadModal">
+    <div class="modal-content">
+        <h2>Select Download</h2>
+
+        <button class="mega" onclick="downloadMega()">MEGA</button>
+        <button class="mediafire" onclick="downloadMediafire()">MediaFire</button>
+        <button class="close" onclick="closeModal()">Cancel</button>
+    </div>
+</div>
+
+<script>
+function openModal() {
+    document.getElementById("downloadModal").style.display = "flex";
+}
+
+function closeModal() {
+    document.getElementById("downloadModal").style.display = "none";
+}
+
+function downloadMega() {
+    window.location.href = "https://mega.nz/file/dnIEAD5J#CRGRkNxyHdr2B1R2v6ev7PmPHhW63dimtDqL4AHz0j0";
+}
+
+function downloadMediafire() {
+    window.location.href = "https://www.mediafire.com/file/layf6oe7yblpttv/VYBE_MENU.exe/file";
+}
+</script>
+
+</body>
+</html>
